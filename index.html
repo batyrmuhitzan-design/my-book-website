@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>《骆驼祥子》 — 宣传页</title>
+
+  <!-- 字体 -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Noto+Sans+SC:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 顶部导航 -->
+  <header class="nav-wrap" id="top">
+    <nav class="nav container" role="navigation" aria-label="主导航">
+      <div class="logo">骆驼祥子</div>
+
+      <button class="hamburger" aria-label="菜单" aria-expanded="false" id="burger">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">首页</a></li>
+        <li><a href="#author">作者</a></li>
+        <li><a href="#intro">简介</a></li>
+        <li><a href="#read">开始阅读</a></li>
+        <li><a href="#related">相关书籍</a></li>
+        <li><a class="auth" href="#auth">登陆/注册</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero / 首屏 -->
+  <main>
+    <section id="home" class="hero" data-parallax-speed="0.5">
+      <!-- 替换提示:想使用 DALL·E 生成的效果图,请把 images/hero.jpg 放入 images/ 并在 style.css 中把 background-image 指向 images/hero.jpg -->
+      <div class="hero-overlay"></div>
+      <div class="hero-inner container">
+        <div class="hero-title">
+          <h1 class="animate stagger">骆驼祥子</h1>
+          <p class="subtitle animate stagger">老舍 · 中国现代文学经典</p>
+          <div class="hero-ctas animate stagger">
+            <a href="#read" class="btn btn-primary">开始阅读</a>
+            <a href="#intro" class="btn btn-ghost">了解简介</a>
+          </div>
+        </div>
+      </div>
+      <!-- 轻微向下提示箭头 -->
+      <div class="scroll-hint" aria-hidden="true">↓</div>
+    </section>
+
+    <!-- 简短分节:作者 -->
+    <section id="author" class="section" data-animate>
+      <div class="container narrow">
+        <h2 class="section-title animate">作者 · 老舍</h2>
+        <p class="lead animate">
+          老舍(1899—1966),原名舒庆春,中国现代文学巨匠。其文字既有市井烟火的质朴,
+          亦有直击人心的现实关怀。代表作包括《茶馆》《四世同堂》《骆驼祥子》等。
+        </p>
+      </div>
+    </section>
+
+    <!-- 简介 -->
+    <section id="intro" class="section dark" data-animate>
+      <div class="container narrow">
+        <h2 class="section-title animate">内容简介</h2>
+        <p class="content animate">
+          《骆驼祥子》以祥子的奋斗与磨难折射旧时北平底层劳动者的生活境遇:
+          三次买车、三次失车,既是命运的反复碾压,也是时代的残酷写照。老舍以细腻笔触描绘出
+          一个理想破灭的过程,令人唏嘘与深思。
+        </p>
+      </div>
+    </section>
+
+    <!-- 开始阅读(示例章节摘录) -->
+    <section id="read" class="section quotes" data-animate>
+      <div class="container narrow">
+        <h2 class="section-title animate">开始阅读 · 书摘</h2>
+
+        <article class="quote animate" data-float>
+          <p>“祥子努力着,像一株小草,在石缝中拼命地钻出来。”</p>
+          <p class="cite">—— 《骆驼祥子》</p>
+        </article>
+
+        <article class="quote animate" data-float>
+          <p>“他想活,可是生活却不给他活的机会。”</p>
+          <p class="cite">—— 《骆驼祥子》</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 相关书籍 -->
+    <section id="related" class="section" data-animate>
+      <div class="container narrow">
+        <h2 class="section-title animate">相关书籍</h2>
+        <div class="cards">
+          <div class="card animate" data-float>
+            <div class="card-title">《茶馆》</div>
+            <div class="card-desc">老舍 · 城市百态的聚焦与人性描摹</div>
+          </div>
+          <div class="card animate" data-float>
+            <div class="card-title">《四世同堂》</div>
+            <div class="card-desc">老舍 · 家国与时代的史诗式书写</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 登陆/注册(占位) -->
+    <section id="auth" class="section dark small" data-animate>
+      <div class="container narrow">
+        <h2 class="section-title animate">登陆 / 注册</h2>
+        <p class="content animate">(此处可接入第三方登陆或自定义表单 — 我可以帮你实现)</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 《骆驼祥子》宣传网站 · 仅作展示</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
